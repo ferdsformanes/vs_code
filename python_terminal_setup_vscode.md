@@ -25,7 +25,7 @@ C:\Users\Ferds\AppData\Local\Programs\Python\Python311\python.exe
 ---
 
 ## Step 3: Add Python Terminal Profile
-In the `settings.json` file, add the following snippet (replace with your Python path):
+In the `settings.json` file, search terminal.integrated.profiles.windows and add the following snippet (replace with your Python path):
 
 ```json
 "terminal.integrated.profiles.windows": {
