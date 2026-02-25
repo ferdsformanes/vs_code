@@ -1,4 +1,4 @@
-# Setting Up Python as Default Terminal in VS Code (Windows 11)
+# Setting Up Python as Default Terminal in VS Code
 
 This guide shows how to configure Visual Studio Code (VS Code) so that the integrated terminal opens directly in Python.
 
