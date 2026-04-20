@@ -93,3 +93,6 @@ df
 * Install and verify Jupyter  
 * Create `.ipynb` file  
 * Run cells interactively  
+
+
+References: https://code.visualstudio.com/docs/datascience/jupyter-notebooks
