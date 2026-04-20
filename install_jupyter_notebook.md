@@ -2,10 +2,10 @@
 
 ## 1. Install Required Extensions
 
-Open VS Code → Extensions (Ctrl + Shift + X) and install:
+Open **VS Code → Extensions** (`Ctrl + Shift + X`) and install:
 
-* Python extension (by Microsoft)  
-* Jupyter extension (by Microsoft)  
+- **Python** extension (by Microsoft)
+- **Jupyter** extension (by Microsoft)
 
 ---
 
@@ -14,85 +14,105 @@ Open VS Code → Extensions (Ctrl + Shift + X) and install:
 Open the terminal in VS Code and run:
 
 ```bash
-pip install notebook
+pip install jupyter
 ```
+
+> **Tip:** Make sure Jupyter is installed in the same Python interpreter that you will select as the notebook kernel (especially important when using virtual environments).
 
 ---
 
 ## 3. Verify Jupyter Installation
 
-After installing, run:
+Run:
 
 ```bash
 jupyter --version
 ```
 
-If installed correctly, it will display the Jupyter version.  
+If installed correctly, it will display the Jupyter version.
 
-You can also check by running:
+You can also verify by running:
 
 ```bash
 jupyter notebook
 ```
 
-This should open Jupyter in your browser.
+> This command opens Jupyter in your **web browser**. This step is only for verification.
+> In VS Code, notebooks run **directly inside the editor** and do not require the browser UI.
 
 ---
 
 ## 4. Open Your Project Folder
 
-* Click File → Open Folder  
-* Select your working directory  
+- Click **File → Open Folder**
+- Select your working directory
 
 ---
 
 ## 5. Create a Jupyter Notebook
 
-* Press Ctrl + Shift + P  
-* Type: `Jupyter: Create New Notebook`  
-* Or create a file with `.ipynb` extension  
+You can create a notebook in either way:
+
+- Press `Ctrl + Shift + P` → type **`Jupyter: Create New Notebook`**
+- Or create a new file with a **`.ipynb`** extension
 
 ---
 
 ## 6. Select Python Interpreter (Kernel)
 
-* Click “Select Kernel” at the top right  
-* Choose your Python interpreter  
+- Click **“Select Kernel”** at the top right of the notebook
+- Choose the Python interpreter **that has Jupyter installed**
 
 ---
 
 ## 7. Write and Run Code
 
-* Each block is a cell  
-* Type Python code inside a cell  
-* Click Run or press **Shift + Enter**  
+- Each block is called a **cell**
+- Type Python code inside a cell
+- Click **Run** or press **Shift + Enter**
 
 Example:
 
-```
+```python
 import pandas as pd
+
 df = pd.DataFrame({
     "device": ["R1", "R2", "SW1"],
     "ip_address": ["192.168.1.1", "192.168.1.2", "192.168.1.10"]
 })
+
 df
 ```
 
+---
+
+## 8. Save Your Notebook
+
+- Press `Ctrl + S` to save
+- The notebook will be saved as a `.ipynb` file
+
+---
+
 ## 9. Useful Shortcuts
 
-* Shift + Enter → Run cell  
-* A → Add cell above  
-* B → Add cell below  
-* DD → Delete cell  
+- **Shift + Enter** → Run current cell
+- **A** → Add cell above
+- **B** → Add cell below
+- **DD** → Delete selected cell
 
 ---
 
 ## ✅ Summary
 
-* Install required extensions  
-* Install and verify Jupyter  
-* Create `.ipynb` file  
-* Run cells interactively  
+- Install required VS Code extensions
+- Install and verify Jupyter
+- Open a project folder
+- Create a `.ipynb` notebook
+- Select the correct Python kernel
+- Run cells interactively
 
+---
 
-References: https://code.visualstudio.com/docs/datascience/jupyter-notebooks
+### References
+
+- https://code.visualstudio.com/docs/datascience/jupyter-notebooks
