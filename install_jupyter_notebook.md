@@ -1,11 +1,13 @@
-# 🧑‍💻 Using Jupyter Notebook in VS Code
+# 🧑‍💻 How to Install Jupyter in VS Code
 
 ## 1. Install Required Extensions
 
 Open VS Code → Extensions (Ctrl + Shift + X) and install:
 
-* Python extension (by Microsoft)
-* Jupyter extension (by Microsoft)
+* Python extension (by Microsoft)  
+* Jupyter extension (by Microsoft)  
+
+---
 
 ## 2. Install Jupyter in Python
 
@@ -15,62 +17,79 @@ Open the terminal in VS Code and run:
 pip install notebook
 ```
 
-## 3. Open Your Project Folder
+---
 
-* Click File → Open Folder
-* Select your working directory
+## 3. Verify Jupyter Installation
 
-## 4. Create a Jupyter Notebook
+After installing, run:
 
-* Press Ctrl + Shift + P
-* Type: Jupyter: Create New Notebook
-* Or create a file with `.ipynb` extension
+```bash
+jupyter --version
+```
 
-## 5. Select Python Interpreter (Kernel)
+If installed correctly, it will display the Jupyter version.  
 
-* Click “Select Kernel” at the top right
-* Choose your Python environment (venv or system Python)
+You can also check by running:
 
-## 6. Write and Run Code
+```bash
+jupyter notebook
+```
 
-* Each block is a cell
-* Type Python code inside a cell
-* Click Run or press Shift + Enter
+This should open Jupyter in your browser.
+
+---
+
+## 4. Open Your Project Folder
+
+* Click File → Open Folder  
+* Select your working directory  
+
+---
+
+## 5. Create a Jupyter Notebook
+
+* Press Ctrl + Shift + P  
+* Type: `Jupyter: Create New Notebook`  
+* Or create a file with `.ipynb` extension  
+
+---
+
+## 6. Select Python Interpreter (Kernel)
+
+* Click “Select Kernel” at the top right  
+* Choose your Python interpreter  
+
+---
+
+## 7. Write and Run Code
+
+* Each block is a cell  
+* Type Python code inside a cell  
+* Click Run or press **Shift + Enter**  
 
 Example:
 
-```python
-import pandas as pd
+```import pandas as pd
 
-df = pd.DataFrame({"a": [1, 2, 3]})
+df = pd.DataFrame({
+    "device": ["R1", "R2", "SW1"],
+    "ip_address": ["192.168.1.1", "192.168.1.2", "192.168.1.10"]
+})
 df
 ```
 
-## 7. View Output Instantly
+## 9. Useful Shortcuts
 
-* Output appears below each cell
-* Useful for data analysis, visualization, and debugging
+* Shift + Enter → Run cell  
+* A → Add cell above  
+* B → Add cell below  
+* DD → Delete cell  
 
-## 8. Useful Shortcuts
-
-* Shift + Enter → Run cell
-* A → Add cell above
-* B → Add cell below
-* DD → Delete cell
-
-## 9. (Optional) Use Virtual Environment
-
-If using venv:
-
-```bash
-python -m venv .venv
-```
-
-Then select it as your kernel in VS Code.
+---
 
 ## ✅ Summary
 
-* Install required extensions
-* Install Jupyter
-* Create `.ipynb` file
-* Run cells interactively
+* Install required extensions  
+* Install and verify Jupyter  
+* Create `.ipynb` file  
+* Run cells interactively  
