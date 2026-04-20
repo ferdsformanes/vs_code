@@ -1,4 +1,4 @@
-# 🧑‍💻 How to Install Jupyter in VS Code
+# 🧑‍💻 How to Set Up Jupyter Notebook in VS Code (Step-by-Step)
 
 ## 1. Install Required Extensions
 
