@@ -11,13 +11,25 @@ Open **VS Code → Extensions** (`Ctrl + Shift + X`) and install:
 
 ## 2. Install Jupyter in Python
 
-Open the terminal in VS Code and run:
+Open the terminal in VS Code and install Jupyter using `pip`.
+
+### Option A: Install classic Jupyter Notebook (official and supported)
+
+```bash
+pip install notebook
+```
+
+This installs the **classic Jupyter Notebook**, as documented on https://jupyter.org/install.
+
+### Option B: Install the full Jupyter meta-package (optional)
 
 ```bash
 pip install jupyter
 ```
 
-> **Tip:** Make sure Jupyter is installed in the same Python interpreter that you will select as the notebook kernel (especially important when using virtual environments).
+This installs Jupyter Notebook **plus additional Jupyter tools** (for example, common Jupyter server components). Either option works with VS Code.
+
+> **Tip:** Make sure Jupyter is installed in the **same Python interpreter** that you will select as the notebook kernel (especially important when using virtual environments).
 
 ---
 
@@ -37,8 +49,9 @@ You can also verify by running:
 jupyter notebook
 ```
 
-> This command opens Jupyter in your **web browser**. This step is only for verification.
-> In VS Code, notebooks run **directly inside the editor** and do not require the browser UI.
+> This command opens Jupyter in your **web browser**.
+> This step is only for verification.
+> In **VS Code**, notebooks run **directly inside the editor** and do not require the browser UI.
 
 ---
 
@@ -89,7 +102,7 @@ df
 ## 8. Save Your Notebook
 
 - Press `Ctrl + S` to save
-- The notebook will be saved as a `.ipynb` file
+- The notebook will be saved as a **`.ipynb`** file
 
 ---
 
@@ -105,7 +118,8 @@ df
 ## ✅ Summary
 
 - Install required VS Code extensions
-- Install and verify Jupyter
+- Install Jupyter (`notebook` or `jupyter`)
+- Verify installation
 - Open a project folder
 - Create a `.ipynb` notebook
 - Select the correct Python kernel
@@ -116,3 +130,4 @@ df
 ### References
 
 - https://code.visualstudio.com/docs/datascience/jupyter-notebooks
+- https://jupyter.org/install
