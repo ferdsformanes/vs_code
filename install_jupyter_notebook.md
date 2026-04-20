@@ -69,8 +69,8 @@ This should open Jupyter in your browser.
 
 Example:
 
-```import pandas as pd
-
+```
+import pandas as pd
 df = pd.DataFrame({
     "device": ["R1", "R2", "SW1"],
     "ip_address": ["192.168.1.1", "192.168.1.2", "192.168.1.10"]
